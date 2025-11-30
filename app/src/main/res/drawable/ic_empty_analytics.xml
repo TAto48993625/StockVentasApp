@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M60,110 A50,50 0,1,1 60,10 A50,50 0,1,1 60,110Z"/>
+    
+    <!-- Chart bars -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,70 L48,70 L48,80 L40,80Z"/>
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M52,55 L60,55 L60,80 L52,80Z"/>
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M64,65 L72,65 L72,80 L64,80Z"/>
+    <path
+        android:fillColor="#757575"
+        android:pathData="M76,45 L84,45 L84,80 L76,80Z"/>
+    
+    <!-- Chart axes -->
+    <path
+        android:fillColor="#424242"
+        android:strokeWidth="2"
+        android:pathData="M35,82 L88,82 M35,40 L35,82"/>
+    
+    <!-- Trend line -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#2196F3"
+        android:strokeWidth="2"
+        android:pathData="M38,75 L50,60 L62,65 L74,48 L86,52"/>
+    
+    <!-- Data points -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M38,75 A3,3 0,1,1 38,69 A3,3 0,1,1 38,75Z M50,60 A3,3 0,1,1 50,54 A3,3 0,1,1 50,60Z M62,65 A3,3 0,1,1 62,59 A3,3 0,1,1 62,65Z M74,48 A3,3 0,1,1 74,42 A3,3 0,1,1 74,48Z M86,52 A3,3 0,1,1 86,46 A3,3 0,1,1 86,52Z"/>
+</vector>

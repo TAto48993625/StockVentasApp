@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Círculo de fondo -->
+    <path
+        android:fillColor="#F5F7FA"
+        android:pathData="M100,20 A80,80 0 1,1 100,180 A80,80 0 1,1 100,20 Z" />
+    
+    <!-- Lupa -->
+    <path
+        android:strokeColor="#9E9E9E"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M80,80 m-25,0 a25,25 0 1,0 50,0 a25,25 0 1,0 -50,0" />
+    
+    <!-- Mango de lupa -->
+    <path
+        android:strokeColor="#9E9E9E"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M100,100 L120,120" />
+    
+    <!-- Cara triste dentro de la lupa -->
+    <path
+        android:strokeColor="#BDBDBD"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M73,75 L73,76 M87,75 L87,76" />
+    
+    <!-- Boca triste -->
+    <path
+        android:strokeColor="#BDBDBD"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:fillType="nonZero"
+        android:pathData="M72,88 Q80,84 88,88" />
+    
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208429527252",
+    "project_id": "stockventasapp-cecf0",
+    "storage_bucket": "stockventasapp-cecf0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208429527252:android:0e5e25a55cdc534e9ccb41",
+        "android_client_info": {
+          "package_name": "com.stockventas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvpwx0Ma_ItgC8bPciNZ9vxg6OvImJ9ME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,77 @@
+═══════════════════════════════════════════════════════════════════
+        🔧 SOLUCIÓN IMPLEMENTADA - PROBLEMAS DE LOGIN
+═══════════════════════════════════════════════════════════════════
+
+📌 RESUMEN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Se implementó una herramienta de diagnóstico integrada en la app para 
+identificar problemas de inicio de sesión.
+
+✅ CREDENCIALES POR DEFECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Usuario:     admin
+Contraseña:  admin123
+
+🔍 CÓMO DIAGNOSTICAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Abre la app StockVentas
+2. En la pantalla de Login, haz clic en "🔍 Diagnóstico"
+3. Lee el reporte que aparece
+
+El diagnóstico te dirá EXACTAMENTE cuál es el problema:
+
+   ✓ Si el hash funciona correctamente
+   ✓ Si hay usuarios en la base de datos
+   ✓ Si el usuario admin existe
+   ✓ Si la contraseña coincide
+   ✓ Por qué el login falla
+
+🛠️ SOLUCIONES RÁPIDAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Solución 1: Limpiar datos de la app
+────────────────────────────────────
+adb shell pm clear com.stockventas
+
+Esto borrará la base de datos y se creará de nuevo con el 
+usuario admin por defecto.
+
+
+Solución 2: Reinstalar la app
+────────────────────────────────────
+adb uninstall com.stockventas
+adb install app/build/outputs/apk/debug/app-debug.apk
+
+Esto desinstalará completamente la app y la instalará de nuevo.
+
+
+Solución 3: Ver la base de datos
+────────────────────────────────────
+adb pull /data/data/com.stockventas/databases/stock_ventas_database .
+sqlite3 stock_ventas_database "SELECT * FROM users;"
+
+Esto te permitirá ver exactamente qué hay en la base de datos.
+
+📝 ARCHIVOS CREADOS/MODIFICADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ DiagnosticActivity.kt           - Actividad de diagnóstico
+✅ activity_diagnostic.xml         - Layout del diagnóstico
+✅ LoginActivity.kt                - Agregado botón diagnóstico
+✅ activity_login.xml              - Agregado botón diagnóstico
+✅ AndroidManifest.xml             - Registrada actividad
+✅ DIAGNOSTICO_LOGIN.md            - Documentación completa
+✅ SOLUCION_LOGIN.txt              - Este archivo
+
+🎯 SIGUIENTE PASO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Ejecuta el diagnóstico en la app
+2. Según lo que muestre, aplica una de las soluciones
+3. Si el diagnóstico muestra "LOGIN EXITOSO", entonces el problema
+   es otro (quizás la contraseña que estás usando)
+
+═══════════════════════════════════════════════════════════════════

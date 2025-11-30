@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Círculo de fondo -->
+    <path
+        android:fillColor="#F5F7FA"
+        android:pathData="M100,20 A80,80 0 1,1 100,180 A80,80 0 1,1 100,20 Z" />
+    
+    <!-- Carpeta vacía -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,80 L80,80 L85,75 L140,75 L140,130 L60,130 Z" />
+    
+    <!-- Solapa de carpeta -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M60,75 L80,75 L85,70 L140,70 L140,80 L60,80 Z" />
+    
+    <!-- Icono de nube con slash (sin backup) -->
+    <path
+        android:strokeColor="#9E9E9E"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M85,100 Q85,95 90,95 L110,95 Q115,95 115,100 L115,105 Q120,105 120,110 L120,115 Q120,120 115,120 L85,120 Q80,120 80,115 L80,110 Q80,105 85,105 Z" />
+    
+    <!-- Línea diagonal (sin backup) -->
+    <path
+        android:strokeColor="#F44336"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M75,125 L125,95" />
+</vector>

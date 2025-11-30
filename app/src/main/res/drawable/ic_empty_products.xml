@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M60,110 A50,50 0,1,1 60,10 A50,50 0,1,1 60,110Z"/>
+    
+    <!-- Box base -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M35,50 L85,50 L85,85 L35,85Z"/>
+    
+    <!-- Box front -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M35,50 L60,35 L85,50 L85,85 L60,100 L35,85Z"/>
+    
+    <!-- Box left side -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M35,50 L35,85 L60,100 L60,65Z"/>
+    
+    <!-- Barcode lines -->
+    <path
+        android:fillColor="#757575"
+        android:strokeWidth="1"
+        android:pathData="M45,60 L45,75 M48,60 L48,75 M50,60 L50,75 M53,60 L53,75 M56,60 L56,75"/>
+    
+    <!-- Tag icon -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M70,55 L78,55 L78,68 L74,72 L70,68Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,59 A1.5,1.5 0,1,1 73,62 A1.5,1.5 0,1,1 73,59Z"/>
+</vector>

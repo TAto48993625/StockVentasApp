@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Material Design 3 - Minimalista -->
+    
+    <!-- Colores Principales -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="primary_light">#BB86FC</color>
+    
+    <!-- Colores de Superficie (Menos Morado, Más Blanco) -->
+    <color name="background">#F5F7FA</color> <!-- Gris hueso muy suave -->
+    <color name="surface">#FFFFFF</color> <!-- Blanco puro para tarjetas -->
+    <color name="surface_variant">#FAFBFC</color> <!-- Blanco casi puro -->
+    <color name="card_background">#FFFFFF</color> <!-- Tarjetas siempre blancas -->
+    
+    <!-- Colores de Texto -->
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    
+    <!-- Estados Críticos (únicos colores fuertes) -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Colores Semánticos para Texto sobre Fondos Claros (WCAG AA Compliant) -->
+    <color name="success_text">#2E7D32</color> <!-- Forest Green - Contraste 4.5:1 -->
+    <color name="error_text">#C62828</color> <!-- Dark Red - Contraste 4.5:1 -->
+    <color name="warning_text">#EF6C00</color> <!-- Dark Orange - Contraste 4.5:1 -->
+    <color name="info_text">#1565C0</color> <!-- Dark Blue - Contraste 4.5:1 -->
+    
+    <!-- Colores de Acento Suaves (SOLO para estados, NO para fondos) -->
+    <color name="accent_green_light">#E8F5E9</color> <!-- Solo para éxito -->
+    <color name="accent_blue_light">#E3F2FD</color> <!-- Solo para info -->
+    <color name="accent_orange_light">#FFF3E0</color> <!-- Solo para warning -->
+    <color name="accent_red_light">#FFEBEE</color> <!-- Solo para error -->
+    
+    <!-- Sombras y Elevación -->
+    <color name="shadow_light">#10000000</color> <!-- Sombra muy sutil -->
+    
+    <!-- Bordes y Divisores -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#EEEEEE</color>
+    
+    <!-- Compatibilidad con tema anterior -->
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ic_launcher_background">#6200EE</color>
+</resources>
